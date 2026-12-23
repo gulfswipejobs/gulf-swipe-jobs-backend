@@ -43,14 +43,14 @@ GULF = ["uae", "united arab emirates", "dubai", "abu dhabi", "sharjah",
 CATEGORIES = [
     ("Hotel Front Office", ["front office", "receptionist", "guest service",
      "guest relations", "concierge", "reservations agent", "front desk",
-     "bell", "doorman", "butler", "guest experience"]),
+     "bell", "doorman", "butler", "guest experience", "telephone operator", "lobby ambassador", "duty manager", "night manager", "guest ambassador"]),
     ("F&B Service", ["waiter", "waitress", "barista", "bartender", "hostess",
      "restaurant", "f&b", "food and beverage", "server", "steward",
-     "banquet", "room service"]),
+     "banquet", "room service", "outlet manager", "bar manager", "restaurant manager", "coffee ambassador", "minibar"]),
     ("Kitchen & Chef", ["chef", "cook", "kitchen", "pastry", "baker",
-     "commis", "demi", "sous"]),
+     "commis", "demi", "sous", "stewarding"]),
     ("Housekeeping", ["housekeeping", "room attendant", "cleanliness",
-     "laundry", "housekeeper"]),
+     "laundry", "housekeeper", "public area attendant", "pressing attendant", "room attendant", "linen"]),
     ("Teacher", ["teacher", "teaching", "tutor", "kindergarten", "primary",
      "secondary", "headteacher", "class teacher"]),
     ("Customer Support", ["customer support", "customer care",
@@ -58,26 +58,26 @@ CATEGORIES = [
      "contact center", "contact centre"]),
     ("Sales", ["sales executive", "sales officer", "sales representative",
      "business development", "account executive", "sales consultant",
-     "sales manager", "sales agent"]),
+     "sales manager", "sales agent", "director of sales", "key account", "inside sales", "account manager", "merchant acquisition", "business development manager"]),
     ("Retail", ["retail", "store manager", "shop assistant", "cashier",
-     "visual merchandiser", "sales associate"]),
+     "visual merchandiser", "sales associate", "fashion consultant", "store supervisor", "boutique"]),
     ("Admin & Office", ["admin", "office assistant", "secretary",
      "data entry", "office manager", "receptionist", "coordinator",
-     "executive assistant", "document controller"]),
+     "executive assistant", "document controller", "human resources", "people & culture", "people and culture", "learning & development", "talent acquisition", "events coordinator", "groups & events"]),
     ("Real Estate", ["real estate", "property consultant", "leasing",
      "broker", "property manager"]),
     ("Airline & Travel", ["cabin crew", "ground staff", "check-in",
      "ticketing", "travel consultant", "airport"]),
-    ("Facilities & Services", ["facilities", "maintenance", "technician",
+    ("Facilities & Services", ["facilities", "maintenance", "technician", "duty engineer", "painter", "carpenter", "joinery", "lifeguard", "pool attendant", "spa therapist", "massage therapist",
      "electrician", "plumber", "hvac", "mep", "supervisor - soft services"]),
     ("IT & Software", ["software", "developer", "engineer - it", "it support",
      "data analyst", "product manager", "devops", "qa engineer"]),
     ("Finance", ["accountant", "finance", "auditor", "bookkeeper",
-     "credit controller", "payroll"]),
+     "credit controller", "payroll", "financial controller", "revenue analyst", "revenue management", "collections", "treasury"]),
     ("Marketing", ["marketing", "social media", "content", "brand",
-     "digital marketing", "seo"]),
+     "digital marketing", "seo", "brand ambassador", "graphic designer", "designer", "photographer", "videographer"]),
     ("Logistics", ["logistics", "warehouse", "delivery", "driver",
-     "supply chain", "storekeeper"]),
+     "supply chain", "storekeeper", "rider", "fleet", "procurement", "purchasing"]),
     ("Healthcare", ["nurse", "doctor", "pharmacist", "medical", "clinic",
      "dentist", "physiotherapist"]),
 ]
@@ -86,6 +86,11 @@ FEE_FLAGS = ["registration fee", "processing fee", "visa fee", "pay a fee",
              "deposit required", "investment required", "commission only",
              "commission-only", "whatsapp only", "telegram"]
 CONFIDENTIAL = {"confidential", "confidentiel", "confidential company", ""}
+NATIONAL_ONLY = ["uae national", "emirati only", "emiratisation", "nationals only",
+                 "national only", "saudi national", "saudi talent", "ksa national",
+                 "qatari national", "kuwaiti national", "omani national",
+                 "bahraini national", "for nationals", "(national)"]
+DROPPED = {"confidential": 0, "national_only": 0, "fee_flag": 0, "old": 0}
 
 def fetch_json(url, headers=None, timeout=30):
     req = urllib.request.Request(url, headers={**UA, **(headers or {})})
@@ -121,16 +126,23 @@ def clean(job):
     """Return job or None if it fails cleaning."""
     title = (job.get("title") or "").strip()
     company = (job.get("company") or "").strip()
-    if not title or company.lower() in CONFIDENTIAL:
+    if not title or company.lower() in CONFIDENTIAL or "confidential" in company.lower():
+        DROPPED["confidential"] += 1
+        return None
+    tl = title.lower()
+    if any(x in tl for x in NATIONAL_ONLY):
+        DROPPED["national_only"] += 1
         return None
     blob = (title + " " + (job.get("snippet") or "")).lower()
     if any(f in blob for f in FEE_FLAGS):
+        DROPPED["fee_flag"] += 1
         return None
     d = parse_date(job.get("posted_at"))
     if d and (NOW - d) > timedelta(days=MAX_AGE_DAYS):
+        DROPPED["old"] += 1
         return None
     job["title"] = title
-    job["company"] = company
+    job["company"] = {"AccorHotel": "Accor", "RHG": "Radisson Hotel Group"}.get(company, company)
     job["category"] = categorize(title, job.get("department", ""))
     job["posted_at"] = d.date().isoformat() if d else None
     job["age_days"] = (NOW - d).days if d else None
@@ -315,6 +327,9 @@ def main():
                                                      key=lambda x: -len(x[1]))},
         "jobs": pool,
         "errors": errors,
+        "source_counts": {t: sum(1 for j in pool if j["source_type"] == t)
+                          for t in sorted({j["source_type"] for j in pool})},
+        "dropped": DROPPED,
     }
     path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "jobs.json")
     with open(path, "w") as f:
@@ -322,6 +337,8 @@ def main():
     print(f"\nTOTAL pool: {len(pool)} jobs")
     for c, n in out["categories"].items():
         print(f"  {c}: {n}")
+    print("source_counts:", out["source_counts"])
+    print("dropped:", DROPPED)
     print("errors:", len(errors))
 
 if __name__ == "__main__":
