@@ -1,26 +1,362 @@
 {
- "generated_at": "2026-12-26T20:19:33.953936+00:00",
- "total_jobs": 838,
+ "generated_at": "2026-12-27T20:19:18.038920+00:00",
+ "total_jobs": 847,
  "categories": {
-  "Other": 233,
-  "F&B Service": 98,
+  "Other": 238,
+  "F&B Service": 101,
   "Kitchen & Chef": 78,
-  "Hotel Front Office": 78,
-  "Facilities & Services": 64,
-  "Sales": 50,
-  "Housekeeping": 45,
-  "Admin & Office": 40,
-  "Marketing": 31,
-  "Finance": 27,
-  "Retail": 25,
+  "Hotel Front Office": 76,
+  "Facilities & Services": 62,
+  "Sales": 51,
+  "Housekeeping": 48,
+  "Admin & Office": 43,
+  "Marketing": 30,
+  "Finance": 26,
+  "Retail": 24,
   "Logistics": 19,
   "Teacher": 18,
+  "Customer Support": 13,
   "IT & Software": 12,
-  "Customer Support": 12,
   "Real Estate": 7,
   "Airline & Travel": 1
  },
  "jobs": [
+  {
+   "title": "Legal Coordinator (تدريب تعاوني)",
+   "company": "Bayut | dubizzle",
+   "location": "Riyadh, Saudi Arabia",
+   "apply_url": "https://apply.workable.com/j/513C3D8A55/apply",
+   "posted_at": "2026-12-27",
+   "source": "Workable",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Admin & Office",
+   "age_days": 0,
+   "trust": 95
+  },
+  {
+   "title": "Concierge",
+   "company": "Accor",
+   "location": "Ras Al-Khaimah, Ras al Khaimah, United Arab Emirates",
+   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000169046189",
+   "posted_at": "2026-12-27",
+   "source": "SmartRecruiters",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Hotel Front Office",
+   "age_days": 0,
+   "trust": 95
+  },
+  {
+   "title": "Waiter",
+   "company": "Accor",
+   "location": "Sharjah, Sharjah, United Arab Emirates",
+   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000169045889",
+   "posted_at": "2026-12-27",
+   "source": "SmartRecruiters",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "F&B Service",
+   "age_days": 0,
+   "trust": 95
+  },
+  {
+   "title": "Buyer",
+   "company": "Accor",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000169044569",
+   "posted_at": "2026-12-27",
+   "source": "SmartRecruiters",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Other",
+   "age_days": 0,
+   "trust": 95
+  },
+  {
+   "title": "Chef de Cuisine, Banquets",
+   "company": "Accor",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000169044529",
+   "posted_at": "2026-12-27",
+   "source": "SmartRecruiters",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "F&B Service",
+   "age_days": 0,
+   "trust": 95
+  },
+  {
+   "title": "Villa Host",
+   "company": "Accor",
+   "location": "Umluj, Tabuk Province, Saudi Arabia",
+   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000169045299",
+   "posted_at": "2026-12-27",
+   "source": "SmartRecruiters",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Other",
+   "age_days": 0,
+   "trust": 95
+  },
+  {
+   "title": "Senior Income & Receivable ( Saudi Only)",
+   "company": "Accor",
+   "location": "Makkah, Makkah Province, Saudi Arabia",
+   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000169044749",
+   "posted_at": "2026-12-27",
+   "source": "SmartRecruiters",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Other",
+   "age_days": 0,
+   "trust": 95
+  },
+  {
+   "title": "Safety Agent - Saudis Only",
+   "company": "Accor",
+   "location": "Madinah, Al Madinah Province, Saudi Arabia",
+   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000169043459",
+   "posted_at": "2026-12-27",
+   "source": "SmartRecruiters",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Other",
+   "age_days": 0,
+   "trust": 95
+  },
+  {
+   "title": "Hostess",
+   "company": "Accor",
+   "location": "Al Khobar, Eastern Province, Saudi Arabia",
+   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000169040569",
+   "posted_at": "2026-12-27",
+   "source": "SmartRecruiters",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "F&B Service",
+   "age_days": 0,
+   "trust": 95
+  },
+  {
+   "title": "Bar Supervisor",
+   "company": "Accor",
+   "location": "Doha, Doha Municipality, Qatar",
+   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000169044919",
+   "posted_at": "2026-12-27",
+   "source": "SmartRecruiters",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Other",
+   "age_days": 0,
+   "trust": 95
+  },
+  {
+   "title": "Front Office Manager",
+   "company": "Accor",
+   "location": "Doha, Doha Municipality, Qatar",
+   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000169043629",
+   "posted_at": "2026-12-27",
+   "source": "SmartRecruiters",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Hotel Front Office",
+   "age_days": 0,
+   "trust": 95
+  },
+  {
+   "title": "Demi Chef De Partie",
+   "company": "Accor",
+   "location": "Doha, Doha Municipality, Qatar",
+   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000169043579",
+   "posted_at": "2026-12-27",
+   "source": "SmartRecruiters",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Kitchen & Chef",
+   "age_days": 0,
+   "trust": 95
+  },
+  {
+   "title": "Room Attendant",
+   "company": "Accor",
+   "location": "Doha, Doha Municipality, Qatar",
+   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000169042159",
+   "posted_at": "2026-12-27",
+   "source": "SmartRecruiters",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Housekeeping",
+   "age_days": 0,
+   "trust": 95
+  },
+  {
+   "title": "Front Office Shift Leader",
+   "company": "Accor",
+   "location": "Manama, Capital Governorate, Bahrain",
+   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000169038629",
+   "posted_at": "2026-12-27",
+   "source": "SmartRecruiters",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Hotel Front Office",
+   "age_days": 0,
+   "trust": 95
+  },
+  {
+   "title": "F&B Storekeeper",
+   "company": "Radisson Hotel Group",
+   "location": "Doha, , Qatar",
+   "apply_url": "https://jobs.smartrecruiters.com/RHG/744000169041439",
+   "posted_at": "2026-12-27",
+   "source": "SmartRecruiters",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "F&B Service",
+   "age_days": 0,
+   "trust": 95
+  },
+  {
+   "title": "Assistant Executive Housekeeper",
+   "company": "Radisson Hotel Group",
+   "location": "Sohar, Al Batinah North Governorate, Oman",
+   "apply_url": "https://jobs.smartrecruiters.com/RHG/744000169041189",
+   "posted_at": "2026-12-27",
+   "source": "SmartRecruiters",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Housekeeping",
+   "age_days": 0,
+   "trust": 95
+  },
+  {
+   "title": "Housekeeping Supervisor",
+   "company": "Radisson Hotel Group",
+   "location": "Sohar, Al Batinah North Governorate, Oman",
+   "apply_url": "https://jobs.smartrecruiters.com/RHG/744000169040509",
+   "posted_at": "2026-12-27",
+   "source": "SmartRecruiters",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Housekeeping",
+   "age_days": 0,
+   "trust": 95
+  },
+  {
+   "title": "Senior UX Service Designer - Guest 360",
+   "company": "Etihad Airways",
+   "location": "Abu Dhabi, , United Arab Emirates",
+   "apply_url": "https://jobs.smartrecruiters.com/EtihadAirways5/744000169010289",
+   "posted_at": "2026-12-26",
+   "source": "SmartRecruiters",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Marketing",
+   "age_days": 0,
+   "trust": 95
+  },
+  {
+   "title": "Launch Territory & Special Zones Assistant Manager",
+   "company": "Delivery Hero",
+   "location": "Riyadh, , Saudi Arabia",
+   "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000169045218",
+   "posted_at": "2026-12-27",
+   "source": "SmartRecruiters",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Other",
+   "age_days": 0,
+   "trust": 95
+  },
+  {
+   "title": "Rider Compliance Assistant Manager",
+   "company": "Delivery Hero",
+   "location": "Riyadh, , Saudi Arabia",
+   "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000169041339",
+   "posted_at": "2026-12-27",
+   "source": "SmartRecruiters",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Logistics",
+   "age_days": 0,
+   "trust": 95
+  },
+  {
+   "title": "Overseas Recruitment Analyst",
+   "company": "Delivery Hero",
+   "location": "Riyadh, , Saudi Arabia",
+   "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000169040618",
+   "posted_at": "2026-12-27",
+   "source": "SmartRecruiters",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Other",
+   "age_days": 0,
+   "trust": 95
+  },
+  {
+   "title": "Stock Coordinator - Zimmermann - Westfield, Jeddah",
+   "company": "Chalhoub Group",
+   "location": "",
+   "apply_url": "https://careers.chalhoubgroup.com/jobs/8946532-stock-coordinator-zimmermann-westfield-jeddah",
+   "posted_at": "2026-12-27",
+   "source": "Teamtailor",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Admin & Office",
+   "age_days": 0,
+   "trust": 95
+  },
+  {
+   "title": "Client Advisor - Zimmermann - Westfield, Jeddah",
+   "company": "Chalhoub Group",
+   "location": "",
+   "apply_url": "https://careers.chalhoubgroup.com/jobs/8946524-client-advisor-zimmermann-westfield-jeddah",
+   "posted_at": "2026-12-27",
+   "source": "Teamtailor",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Other",
+   "age_days": 0,
+   "trust": 95
+  },
+  {
+   "title": "Senior Client Advisor - Zimmermann - Westfield Mall, Jeddah",
+   "company": "Chalhoub Group",
+   "location": "",
+   "apply_url": "https://careers.chalhoubgroup.com/jobs/8946520-senior-client-advisor-zimmermann-westfield-mall-jeddah",
+   "posted_at": "2026-12-27",
+   "source": "Teamtailor",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Other",
+   "age_days": 0,
+   "trust": 95
+  },
   {
    "title": "Housekeeping Supervisor",
    "company": "Rotana Hotels",
@@ -32,7 +368,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 0,
+   "age_days": 1,
    "trust": 95
   },
   {
@@ -46,7 +382,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 0,
+   "age_days": 1,
    "trust": 95
   },
   {
@@ -60,7 +396,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 1,
+   "age_days": 2,
    "trust": 95
   },
   {
@@ -74,7 +410,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 1,
+   "age_days": 2,
    "trust": 95
   },
   {
@@ -88,7 +424,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 1,
+   "age_days": 2,
    "trust": 95
   },
   {
@@ -102,7 +438,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 1,
+   "age_days": 2,
    "trust": 95
   },
   {
@@ -116,7 +452,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 1,
+   "age_days": 2,
    "trust": 95
   },
   {
@@ -130,7 +466,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 1,
+   "age_days": 2,
    "trust": 95
   },
   {
@@ -144,7 +480,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 1,
+   "age_days": 2,
    "trust": 95
   },
   {
@@ -158,7 +494,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 1,
+   "age_days": 2,
    "trust": 95
   },
   {
@@ -172,7 +508,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 1,
+   "age_days": 2,
    "trust": 95
   },
   {
@@ -186,7 +522,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 1,
+   "age_days": 2,
    "trust": 95
   },
   {
@@ -200,7 +536,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 1,
+   "age_days": 2,
    "trust": 95
   },
   {
@@ -214,7 +550,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Marketing",
-   "age_days": 1,
+   "age_days": 2,
    "trust": 95
   },
   {
@@ -228,7 +564,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 1,
+   "age_days": 2,
    "trust": 95
   },
   {
@@ -242,7 +578,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 1,
+   "age_days": 2,
    "trust": 95
   },
   {
@@ -256,7 +592,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 1,
+   "age_days": 2,
    "trust": 95
   },
   {
@@ -270,7 +606,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -284,7 +620,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -298,7 +634,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -312,7 +648,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -326,7 +662,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -340,7 +676,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -354,7 +690,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -368,7 +704,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -382,7 +718,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -396,7 +732,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -410,7 +746,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -424,7 +760,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -438,7 +774,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Admin & Office",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -452,7 +788,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -466,7 +802,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -480,7 +816,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -494,7 +830,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -508,7 +844,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -522,7 +858,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -536,7 +872,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -550,7 +886,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -564,7 +900,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -578,7 +914,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -592,7 +928,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -606,7 +942,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -620,7 +956,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -634,7 +970,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -648,7 +984,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -662,7 +998,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Admin & Office",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -676,7 +1012,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Admin & Office",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -690,7 +1026,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "IT & Software",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -704,7 +1040,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Retail",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -718,7 +1054,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 95
   },
   {
@@ -732,7 +1068,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -746,7 +1082,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -760,7 +1096,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -774,7 +1110,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Teacher",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -788,7 +1124,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Teacher",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -802,7 +1138,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Teacher",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -816,7 +1152,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Teacher",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -830,7 +1166,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -844,7 +1180,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -858,7 +1194,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -872,7 +1208,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -886,7 +1222,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -900,7 +1236,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -914,7 +1250,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -928,7 +1264,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -942,7 +1278,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -956,7 +1292,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -970,7 +1306,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -984,7 +1320,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -998,7 +1334,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -1012,7 +1348,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -1026,7 +1362,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -1040,7 +1376,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -1054,7 +1390,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -1068,7 +1404,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -1082,7 +1418,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Admin & Office",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -1096,7 +1432,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -1110,7 +1446,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Marketing",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -1124,7 +1460,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Marketing",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -1138,7 +1474,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -1152,7 +1488,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -1166,7 +1502,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -1180,7 +1516,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -1194,7 +1530,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -1208,7 +1544,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -1222,7 +1558,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -1236,7 +1572,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -1250,7 +1586,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -1264,7 +1600,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -1278,7 +1614,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -1292,7 +1628,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -1306,7 +1642,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -1320,7 +1656,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Marketing",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -1334,7 +1670,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 95
   },
   {
@@ -1348,7 +1684,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1362,7 +1698,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Marketing",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1376,7 +1712,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1390,7 +1726,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1404,7 +1740,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1418,7 +1754,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1432,7 +1768,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1446,7 +1782,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1460,7 +1796,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1474,7 +1810,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Admin & Office",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1488,7 +1824,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1502,7 +1838,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1516,7 +1852,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1530,7 +1866,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1544,7 +1880,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1558,7 +1894,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1572,7 +1908,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Finance",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1586,7 +1922,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1600,7 +1936,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1614,7 +1950,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1628,7 +1964,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Admin & Office",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1642,7 +1978,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1656,7 +1992,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Marketing",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1670,7 +2006,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Admin & Office",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1684,7 +2020,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1698,7 +2034,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1712,7 +2048,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1726,7 +2062,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1740,7 +2076,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1754,7 +2090,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1768,7 +2104,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1782,21 +2118,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 4,
-   "trust": 95
-  },
-  {
-   "title": "Reservations Agent - Arabic Speaking",
-   "company": "Accor",
-   "location": "Doha, Doha Municipality, Qatar",
-   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000168458689",
-   "posted_at": "2026-12-22",
-   "source": "SmartRecruiters",
-   "source_type": "employer",
-   "salary": null,
-   "visa_sponsorship": false,
-   "category": "Hotel Front Office",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1810,7 +2132,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1824,7 +2146,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1838,7 +2160,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1852,7 +2174,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1866,7 +2188,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Finance",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1880,7 +2202,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1894,7 +2216,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Logistics",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1908,7 +2230,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1922,21 +2244,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Finance",
-   "age_days": 4,
-   "trust": 95
-  },
-  {
-   "title": "Merchant Acquisition Intern",
-   "company": "Tamara",
-   "location": "Sharjah, United Arab Emirates",
-   "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/5085861101",
-   "posted_at": "2026-12-22",
-   "source": "Greenhouse",
-   "source_type": "employer",
-   "salary": null,
-   "visa_sponsorship": false,
-   "category": "Sales",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1950,7 +2258,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1964,7 +2272,21 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 4,
+   "age_days": 5,
+   "trust": 95
+  },
+  {
+   "title": "Merchant Acquisition Intern",
+   "company": "Tamara",
+   "location": "Sharjah, United Arab Emirates",
+   "apply_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/5085861101",
+   "posted_at": "2026-12-22",
+   "source": "Greenhouse",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Sales",
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1978,7 +2300,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -1992,7 +2314,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -2006,7 +2328,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -2020,7 +2342,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 95
   },
   {
@@ -2034,7 +2356,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2048,7 +2370,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2062,7 +2384,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2076,7 +2398,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2090,7 +2412,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2104,7 +2426,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2118,7 +2440,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2132,7 +2454,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2146,7 +2468,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2160,7 +2482,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Admin & Office",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2174,7 +2496,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2188,7 +2510,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2202,7 +2524,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2216,7 +2538,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2230,7 +2552,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2244,7 +2566,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2258,7 +2580,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2272,7 +2594,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2286,7 +2608,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2300,7 +2622,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2314,7 +2636,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2328,7 +2650,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2342,7 +2664,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2356,7 +2678,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2370,7 +2692,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2384,7 +2706,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2398,7 +2720,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2412,7 +2734,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Marketing",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2426,7 +2748,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2440,7 +2762,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Marketing",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2454,7 +2776,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2468,7 +2790,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Admin & Office",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2482,7 +2804,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Retail",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 95
   },
   {
@@ -2496,7 +2818,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 6,
+   "age_days": 7,
    "trust": 95
   },
   {
@@ -2510,7 +2832,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 6,
+   "age_days": 7,
    "trust": 95
   },
   {
@@ -2524,7 +2846,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Finance",
-   "age_days": 6,
+   "age_days": 7,
    "trust": 95
   },
   {
@@ -2538,7 +2860,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 6,
+   "age_days": 7,
    "trust": 95
   },
   {
@@ -2552,7 +2874,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 6,
+   "age_days": 7,
    "trust": 95
   },
   {
@@ -2566,7 +2888,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 6,
+   "age_days": 7,
    "trust": 95
   },
   {
@@ -2580,7 +2902,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 6,
+   "age_days": 7,
    "trust": 95
   },
   {
@@ -2594,7 +2916,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 6,
+   "age_days": 7,
    "trust": 95
   },
   {
@@ -2608,7 +2930,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 6,
+   "age_days": 7,
    "trust": 95
   },
   {
@@ -2622,7 +2944,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Marketing",
-   "age_days": 6,
+   "age_days": 7,
    "trust": 95
   },
   {
@@ -2636,7 +2958,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 6,
+   "age_days": 7,
    "trust": 95
   },
   {
@@ -2650,7 +2972,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 6,
+   "age_days": 7,
    "trust": 95
   },
   {
@@ -2664,7 +2986,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 6,
+   "age_days": 7,
    "trust": 95
   },
   {
@@ -2678,7 +3000,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 6,
+   "age_days": 7,
    "trust": 95
   },
   {
@@ -2692,7 +3014,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 6,
+   "age_days": 7,
    "trust": 95
   },
   {
@@ -2706,7 +3028,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 6,
+   "age_days": 7,
    "trust": 95
   },
   {
@@ -2720,7 +3042,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Finance",
-   "age_days": 6,
+   "age_days": 7,
    "trust": 95
   },
   {
@@ -2734,7 +3056,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Admin & Office",
-   "age_days": 6,
+   "age_days": 7,
    "trust": 95
   },
   {
@@ -2748,7 +3070,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 6,
+   "age_days": 7,
    "trust": 95
   },
   {
@@ -2762,7 +3084,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 6,
+   "age_days": 7,
    "trust": 95
   },
   {
@@ -2776,7 +3098,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 6,
+   "age_days": 7,
    "trust": 95
   },
   {
@@ -2790,7 +3112,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 6,
+   "age_days": 7,
    "trust": 95
   },
   {
@@ -2804,7 +3126,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Customer Support",
-   "age_days": 6,
+   "age_days": 7,
    "trust": 95
   },
   {
@@ -2814,104 +3136,6 @@
    "apply_url": "https://careers.chalhoubgroup.com/jobs/8915626-chalhoub-group-chanel-beauty-consultant",
    "posted_at": "2026-12-20",
    "source": "Teamtailor",
-   "source_type": "employer",
-   "salary": null,
-   "visa_sponsorship": false,
-   "category": "Other",
-   "age_days": 6,
-   "trust": 95
-  },
-  {
-   "title": "Cashier",
-   "company": "Accor",
-   "location": "Dubai, Dubai, United Arab Emirates",
-   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000167998249",
-   "posted_at": "2026-12-19",
-   "source": "SmartRecruiters",
-   "source_type": "employer",
-   "salary": null,
-   "visa_sponsorship": false,
-   "category": "Retail",
-   "age_days": 7,
-   "trust": 95
-  },
-  {
-   "title": "Guest Relations Agent",
-   "company": "Accor",
-   "location": "Dubai, Dubai, United Arab Emirates",
-   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000167998014",
-   "posted_at": "2026-12-19",
-   "source": "SmartRecruiters",
-   "source_type": "employer",
-   "salary": null,
-   "visa_sponsorship": false,
-   "category": "Hotel Front Office",
-   "age_days": 7,
-   "trust": 95
-  },
-  {
-   "title": "Laundry Attendant",
-   "company": "Accor",
-   "location": "Dubai, Dubai, United Arab Emirates",
-   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000167998029",
-   "posted_at": "2026-12-19",
-   "source": "SmartRecruiters",
-   "source_type": "employer",
-   "salary": null,
-   "visa_sponsorship": false,
-   "category": "Housekeeping",
-   "age_days": 7,
-   "trust": 95
-  },
-  {
-   "title": "Reservations Agent",
-   "company": "Accor",
-   "location": "Dubai, Dubai, United Arab Emirates",
-   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000167997889",
-   "posted_at": "2026-12-19",
-   "source": "SmartRecruiters",
-   "source_type": "employer",
-   "salary": null,
-   "visa_sponsorship": false,
-   "category": "Hotel Front Office",
-   "age_days": 7,
-   "trust": 95
-  },
-  {
-   "title": "Housekeeping Supervisor (Night)",
-   "company": "Accor",
-   "location": "Dubai, Dubai, United Arab Emirates",
-   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000167997679",
-   "posted_at": "2026-12-19",
-   "source": "SmartRecruiters",
-   "source_type": "employer",
-   "salary": null,
-   "visa_sponsorship": false,
-   "category": "Housekeeping",
-   "age_days": 7,
-   "trust": 95
-  },
-  {
-   "title": "Driver (Bus)",
-   "company": "Accor",
-   "location": "Dubai, Dubai, United Arab Emirates",
-   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000167997529",
-   "posted_at": "2026-12-19",
-   "source": "SmartRecruiters",
-   "source_type": "employer",
-   "salary": null,
-   "visa_sponsorship": false,
-   "category": "Logistics",
-   "age_days": 7,
-   "trust": 95
-  },
-  {
-   "title": "Pool & Beach Attendant",
-   "company": "Accor",
-   "location": "Ras Al-Khaimah, Ras al Khaimah, United Arab Emirates",
-   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000167996439",
-   "posted_at": "2026-12-19",
-   "source": "SmartRecruiters",
    "source_type": "employer",
    "salary": null,
    "visa_sponsorship": false,
@@ -3074,6 +3298,104 @@
    "trust": 93
   },
   {
+   "title": "Cashier",
+   "company": "Accor",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000167998249",
+   "posted_at": "2026-12-19",
+   "source": "SmartRecruiters",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Retail",
+   "age_days": 8,
+   "trust": 90
+  },
+  {
+   "title": "Guest Relations Agent",
+   "company": "Accor",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000167998014",
+   "posted_at": "2026-12-19",
+   "source": "SmartRecruiters",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Hotel Front Office",
+   "age_days": 8,
+   "trust": 90
+  },
+  {
+   "title": "Laundry Attendant",
+   "company": "Accor",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000167998029",
+   "posted_at": "2026-12-19",
+   "source": "SmartRecruiters",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Housekeeping",
+   "age_days": 8,
+   "trust": 90
+  },
+  {
+   "title": "Reservations Agent",
+   "company": "Accor",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000167997889",
+   "posted_at": "2026-12-19",
+   "source": "SmartRecruiters",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Hotel Front Office",
+   "age_days": 8,
+   "trust": 90
+  },
+  {
+   "title": "Housekeeping Supervisor (Night)",
+   "company": "Accor",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000167997679",
+   "posted_at": "2026-12-19",
+   "source": "SmartRecruiters",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Housekeeping",
+   "age_days": 8,
+   "trust": 90
+  },
+  {
+   "title": "Driver (Bus)",
+   "company": "Accor",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000167997529",
+   "posted_at": "2026-12-19",
+   "source": "SmartRecruiters",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Logistics",
+   "age_days": 8,
+   "trust": 90
+  },
+  {
+   "title": "Pool & Beach Attendant",
+   "company": "Accor",
+   "location": "Ras Al-Khaimah, Ras al Khaimah, United Arab Emirates",
+   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000167996439",
+   "posted_at": "2026-12-19",
+   "source": "SmartRecruiters",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Other",
+   "age_days": 8,
+   "trust": 90
+  },
+  {
    "title": "Accounts Supervisor - Payable",
    "company": "Rotana Hotels",
    "location": "Dubai, United Arab Emirates",
@@ -3084,7 +3406,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3098,7 +3420,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3112,7 +3434,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3126,7 +3448,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3140,7 +3462,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Retail",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3154,7 +3476,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3168,7 +3490,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Real Estate",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3182,7 +3504,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Real Estate",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3196,7 +3518,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Real Estate",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3210,7 +3532,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3224,7 +3546,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3238,7 +3560,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3252,7 +3574,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3266,7 +3588,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3280,7 +3602,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3294,7 +3616,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3308,7 +3630,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3322,7 +3644,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3336,21 +3658,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Airline & Travel",
-   "age_days": 8,
-   "trust": 90
-  },
-  {
-   "title": "Senior UX Service Designer - Guest 360",
-   "company": "Etihad Airways",
-   "location": "Abu Dhabi, , United Arab Emirates",
-   "apply_url": "https://jobs.smartrecruiters.com/EtihadAirways5/744000167841479",
-   "posted_at": "2026-12-18",
-   "source": "SmartRecruiters",
-   "source_type": "employer",
-   "salary": null,
-   "visa_sponsorship": false,
-   "category": "Marketing",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3364,7 +3672,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3378,7 +3686,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3392,7 +3700,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "IT & Software",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3406,7 +3714,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "IT & Software",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3420,7 +3728,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "IT & Software",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3434,7 +3742,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3448,7 +3756,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Marketing",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3462,7 +3770,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "IT & Software",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3476,7 +3784,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Logistics",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3490,7 +3798,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3504,7 +3812,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3518,7 +3826,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3532,7 +3840,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3546,7 +3854,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3560,7 +3868,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 8,
+   "age_days": 9,
    "trust": 90
   },
   {
@@ -3574,7 +3882,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Admin & Office",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -3588,7 +3896,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -3602,7 +3910,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Marketing",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -3616,7 +3924,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -3630,7 +3938,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Real Estate",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -3644,7 +3952,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Customer Support",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -3658,7 +3966,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -3672,7 +3980,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -3686,7 +3994,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Real Estate",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -3700,7 +4008,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Customer Support",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -3714,7 +4022,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Finance",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -3728,7 +4036,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Real Estate",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -3742,7 +4050,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -3756,7 +4064,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -3770,7 +4078,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Finance",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -3784,7 +4092,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -3798,7 +4106,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Admin & Office",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -3812,7 +4120,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -3826,7 +4134,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -3840,7 +4148,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -3854,7 +4162,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Teacher",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -3868,7 +4176,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -3882,7 +4190,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -3896,21 +4204,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 9,
-   "trust": 90
-  },
-  {
-   "title": "Marketing Agent - SAUDIS ONLY",
-   "company": "Accor",
-   "location": "Makkah, Makkah Province, Saudi Arabia",
-   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000167646715",
-   "posted_at": "2026-12-17",
-   "source": "SmartRecruiters",
-   "source_type": "employer",
-   "salary": null,
-   "visa_sponsorship": false,
-   "category": "Marketing",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -3924,7 +4218,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -3938,7 +4232,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -3952,7 +4246,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -3966,21 +4260,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 9,
-   "trust": 90
-  },
-  {
-   "title": "Ordertaker",
-   "company": "Accor",
-   "location": "Doha, Doha Municipality, Qatar",
-   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000167690541",
-   "posted_at": "2026-12-17",
-   "source": "SmartRecruiters",
-   "source_type": "employer",
-   "salary": null,
-   "visa_sponsorship": false,
-   "category": "Other",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -3994,7 +4274,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -4008,7 +4288,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -4022,7 +4302,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Marketing",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -4036,7 +4316,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Finance",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -4050,7 +4330,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Finance",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -4064,7 +4344,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Marketing",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -4078,7 +4358,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "IT & Software",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -4092,7 +4372,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "IT & Software",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -4106,7 +4386,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -4120,7 +4400,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -4134,7 +4414,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -4148,7 +4428,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -4162,7 +4442,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -4176,7 +4456,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Finance",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -4190,7 +4470,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Finance",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -4204,7 +4484,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -4218,7 +4498,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -4232,7 +4512,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -4246,7 +4526,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -4260,7 +4540,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -4274,7 +4554,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -4288,7 +4568,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -4302,7 +4582,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -4316,7 +4596,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -4330,7 +4610,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -4344,7 +4624,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -4358,7 +4638,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -4372,7 +4652,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Marketing",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -4386,7 +4666,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Retail",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -4400,7 +4680,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Retail",
-   "age_days": 9,
+   "age_days": 10,
    "trust": 90
   },
   {
@@ -4414,7 +4694,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4428,7 +4708,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4442,7 +4722,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4456,7 +4736,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4470,7 +4750,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Admin & Office",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4484,7 +4764,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4498,7 +4778,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Logistics",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4512,7 +4792,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4526,7 +4806,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4540,7 +4820,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4554,7 +4834,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4568,7 +4848,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Marketing",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4582,7 +4862,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4596,7 +4876,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4610,7 +4890,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4624,7 +4904,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4638,7 +4918,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4652,21 +4932,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 10,
-   "trust": 90
-  },
-  {
-   "title": "Spa Receptionist",
-   "company": "Accor",
-   "location": "Dubai, Dubai, United Arab Emirates",
-   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000167367799",
-   "posted_at": "2026-12-16",
-   "source": "SmartRecruiters",
-   "source_type": "employer",
-   "salary": null,
-   "visa_sponsorship": false,
-   "category": "Hotel Front Office",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4680,7 +4946,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4694,7 +4960,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4708,7 +4974,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4722,7 +4988,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4736,7 +5002,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Admin & Office",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4750,7 +5016,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4764,7 +5030,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4778,21 +5044,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 10,
-   "trust": 90
-  },
-  {
-   "title": "Reliability Engineer",
-   "company": "Etihad Airways",
-   "location": "Abu Dhabi, , United Arab Emirates",
-   "apply_url": "https://jobs.smartrecruiters.com/EtihadAirways5/744000167369349",
-   "posted_at": "2026-12-16",
-   "source": "SmartRecruiters",
-   "source_type": "employer",
-   "salary": null,
-   "visa_sponsorship": false,
-   "category": "Other",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4806,7 +5058,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4820,7 +5072,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4834,7 +5086,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4848,7 +5100,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4862,7 +5114,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4876,7 +5128,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4890,7 +5142,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4904,7 +5156,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Retail",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4918,7 +5170,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 10,
+   "age_days": 11,
    "trust": 90
   },
   {
@@ -4932,7 +5184,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Admin & Office",
-   "age_days": 11,
+   "age_days": 12,
    "trust": 90
   },
   {
@@ -4946,7 +5198,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 11,
+   "age_days": 12,
    "trust": 90
   },
   {
@@ -4960,7 +5212,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Admin & Office",
-   "age_days": 11,
+   "age_days": 12,
    "trust": 90
   },
   {
@@ -4974,7 +5226,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Admin & Office",
-   "age_days": 11,
+   "age_days": 12,
    "trust": 90
   },
   {
@@ -4988,7 +5240,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 11,
+   "age_days": 12,
    "trust": 90
   },
   {
@@ -5002,7 +5254,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 11,
+   "age_days": 12,
    "trust": 90
   },
   {
@@ -5016,7 +5268,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 11,
+   "age_days": 12,
    "trust": 90
   },
   {
@@ -5030,7 +5282,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 11,
+   "age_days": 12,
    "trust": 90
   },
   {
@@ -5044,7 +5296,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Marketing",
-   "age_days": 11,
+   "age_days": 12,
    "trust": 90
   },
   {
@@ -5058,7 +5310,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Finance",
-   "age_days": 11,
+   "age_days": 12,
    "trust": 90
   },
   {
@@ -5072,7 +5324,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 11,
+   "age_days": 12,
    "trust": 90
   },
   {
@@ -5086,7 +5338,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Marketing",
-   "age_days": 11,
+   "age_days": 12,
    "trust": 90
   },
   {
@@ -5100,7 +5352,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 11,
+   "age_days": 12,
    "trust": 90
   },
   {
@@ -5114,7 +5366,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 11,
+   "age_days": 12,
    "trust": 90
   },
   {
@@ -5128,7 +5380,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 11,
+   "age_days": 12,
    "trust": 90
   },
   {
@@ -5142,7 +5394,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 11,
+   "age_days": 12,
    "trust": 90
   },
   {
@@ -5156,7 +5408,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 11,
+   "age_days": 12,
    "trust": 90
   },
   {
@@ -5170,7 +5422,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 11,
+   "age_days": 12,
    "trust": 90
   },
   {
@@ -5184,7 +5436,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 11,
+   "age_days": 12,
    "trust": 90
   },
   {
@@ -5198,7 +5450,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 11,
+   "age_days": 12,
    "trust": 90
   },
   {
@@ -5212,7 +5464,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 11,
+   "age_days": 12,
    "trust": 90
   },
   {
@@ -5226,7 +5478,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 11,
+   "age_days": 12,
    "trust": 90
   },
   {
@@ -5240,7 +5492,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 11,
+   "age_days": 12,
    "trust": 90
   },
   {
@@ -5254,7 +5506,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 11,
+   "age_days": 12,
    "trust": 90
   },
   {
@@ -5268,7 +5520,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Retail",
-   "age_days": 11,
+   "age_days": 12,
    "trust": 90
   },
   {
@@ -5282,7 +5534,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Retail",
-   "age_days": 11,
+   "age_days": 12,
    "trust": 90
   },
   {
@@ -5296,7 +5548,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 12,
+   "age_days": 13,
    "trust": 90
   },
   {
@@ -5310,7 +5562,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 12,
+   "age_days": 13,
    "trust": 90
   },
   {
@@ -5324,7 +5576,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 12,
+   "age_days": 13,
    "trust": 90
   },
   {
@@ -5338,7 +5590,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 12,
+   "age_days": 13,
    "trust": 90
   },
   {
@@ -5352,7 +5604,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 12,
+   "age_days": 13,
    "trust": 90
   },
   {
@@ -5366,7 +5618,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 12,
+   "age_days": 13,
    "trust": 90
   },
   {
@@ -5380,7 +5632,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 12,
+   "age_days": 13,
    "trust": 90
   },
   {
@@ -5394,7 +5646,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 12,
+   "age_days": 13,
    "trust": 90
   },
   {
@@ -5408,7 +5660,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 12,
+   "age_days": 13,
    "trust": 90
   },
   {
@@ -5422,7 +5674,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 12,
+   "age_days": 13,
    "trust": 90
   },
   {
@@ -5436,7 +5688,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 12,
+   "age_days": 13,
    "trust": 90
   },
   {
@@ -5450,7 +5702,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 12,
+   "age_days": 13,
    "trust": 90
   },
   {
@@ -5464,7 +5716,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 12,
+   "age_days": 13,
    "trust": 90
   },
   {
@@ -5478,7 +5730,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 12,
+   "age_days": 13,
    "trust": 90
   },
   {
@@ -5492,7 +5744,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 12,
+   "age_days": 13,
    "trust": 90
   },
   {
@@ -5506,21 +5758,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 12,
-   "trust": 90
-  },
-  {
-   "title": "Demi Chef De Partie",
-   "company": "Accor",
-   "location": "Doha, Doha Municipality, Qatar",
-   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000166885679",
-   "posted_at": "2026-12-14",
-   "source": "SmartRecruiters",
-   "source_type": "employer",
-   "salary": null,
-   "visa_sponsorship": false,
-   "category": "Kitchen & Chef",
-   "age_days": 12,
+   "age_days": 13,
    "trust": 90
   },
   {
@@ -5534,7 +5772,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 12,
+   "age_days": 13,
    "trust": 90
   },
   {
@@ -5548,7 +5786,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 12,
+   "age_days": 13,
    "trust": 90
   },
   {
@@ -5562,7 +5800,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 12,
+   "age_days": 13,
    "trust": 90
   },
   {
@@ -5576,49 +5814,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 12,
-   "trust": 90
-  },
-  {
-   "title": "Premium Guest Relations Rep",
-   "company": "Etihad Airways",
-   "location": "Abu Dhabi, , United Arab Emirates",
-   "apply_url": "https://jobs.smartrecruiters.com/EtihadAirways5/744000166990550",
-   "posted_at": "2026-12-14",
-   "source": "SmartRecruiters",
-   "source_type": "employer",
-   "salary": null,
-   "visa_sponsorship": false,
-   "category": "Hotel Front Office",
-   "age_days": 12,
-   "trust": 90
-  },
-  {
-   "title": "Guest Transport Planner",
-   "company": "Etihad Airways",
-   "location": "Abu Dhabi, , United Arab Emirates",
-   "apply_url": "https://jobs.smartrecruiters.com/EtihadAirways5/744000166956358",
-   "posted_at": "2026-12-14",
-   "source": "SmartRecruiters",
-   "source_type": "employer",
-   "salary": null,
-   "visa_sponsorship": false,
-   "category": "Other",
-   "age_days": 12,
-   "trust": 90
-  },
-  {
-   "title": "Data Scientist",
-   "company": "Etihad Airways",
-   "location": "Abu Dhabi, , United Arab Emirates",
-   "apply_url": "https://jobs.smartrecruiters.com/EtihadAirways5/744000166872449",
-   "posted_at": "2026-12-14",
-   "source": "SmartRecruiters",
-   "source_type": "employer",
-   "salary": null,
-   "visa_sponsorship": false,
-   "category": "Other",
-   "age_days": 12,
+   "age_days": 13,
    "trust": 90
   },
   {
@@ -5632,7 +5828,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 12,
+   "age_days": 13,
    "trust": 90
   },
   {
@@ -5646,7 +5842,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 12,
+   "age_days": 13,
    "trust": 90
   },
   {
@@ -5660,7 +5856,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 12,
+   "age_days": 13,
    "trust": 90
   },
   {
@@ -5674,7 +5870,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 12,
+   "age_days": 13,
    "trust": 90
   },
   {
@@ -5688,7 +5884,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Marketing",
-   "age_days": 12,
+   "age_days": 13,
    "trust": 90
   },
   {
@@ -5702,7 +5898,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 12,
+   "age_days": 13,
    "trust": 90
   },
   {
@@ -5716,7 +5912,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Marketing",
-   "age_days": 12,
+   "age_days": 13,
    "trust": 90
   },
   {
@@ -5730,7 +5926,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Marketing",
-   "age_days": 12,
+   "age_days": 13,
    "trust": 90
   },
   {
@@ -5744,7 +5940,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 12,
+   "age_days": 13,
    "trust": 90
   },
   {
@@ -5758,7 +5954,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Admin & Office",
-   "age_days": 12,
+   "age_days": 13,
    "trust": 90
   },
   {
@@ -5772,7 +5968,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 12,
+   "age_days": 13,
    "trust": 90
   },
   {
@@ -5786,7 +5982,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 13,
+   "age_days": 14,
    "trust": 90
   },
   {
@@ -5800,7 +5996,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 13,
+   "age_days": 14,
    "trust": 90
   },
   {
@@ -5814,7 +6010,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 13,
+   "age_days": 14,
    "trust": 90
   },
   {
@@ -5828,7 +6024,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 13,
+   "age_days": 14,
    "trust": 90
   },
   {
@@ -5842,7 +6038,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 13,
+   "age_days": 14,
    "trust": 90
   },
   {
@@ -5856,7 +6052,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 13,
+   "age_days": 14,
    "trust": 90
   },
   {
@@ -5870,7 +6066,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 13,
+   "age_days": 14,
    "trust": 90
   },
   {
@@ -5884,7 +6080,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Finance",
-   "age_days": 13,
+   "age_days": 14,
    "trust": 90
   },
   {
@@ -5898,7 +6094,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 13,
+   "age_days": 14,
    "trust": 90
   },
   {
@@ -5912,7 +6108,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 13,
+   "age_days": 14,
    "trust": 90
   },
   {
@@ -5926,21 +6122,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 13,
-   "trust": 90
-  },
-  {
-   "title": "Waitress / Hostess – Cigar Lounge",
-   "company": "Accor",
-   "location": "Manama, Capital Governorate, Bahrain",
-   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000166821629",
-   "posted_at": "2026-12-13",
-   "source": "SmartRecruiters",
-   "source_type": "employer",
-   "salary": null,
-   "visa_sponsorship": false,
-   "category": "F&B Service",
-   "age_days": 13,
+   "age_days": 14,
    "trust": 90
   },
   {
@@ -5954,7 +6136,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 13,
+   "age_days": 14,
    "trust": 90
   },
   {
@@ -5968,7 +6150,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 13,
+   "age_days": 14,
    "trust": 90
   },
   {
@@ -5982,7 +6164,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 13,
+   "age_days": 14,
    "trust": 90
   },
   {
@@ -5996,21 +6178,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 14,
-   "trust": 90
-  },
-  {
-   "title": "Front Office Manager",
-   "company": "Accor",
-   "location": "Doha, Doha Municipality, Qatar",
-   "apply_url": "https://jobs.smartrecruiters.com/AccorHotel/744000166786669",
-   "posted_at": "2026-12-12",
-   "source": "SmartRecruiters",
-   "source_type": "employer",
-   "salary": null,
-   "visa_sponsorship": false,
-   "category": "Hotel Front Office",
-   "age_days": 14,
+   "age_days": 15,
    "trust": 90
   },
   {
@@ -6024,7 +6192,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 15,
+   "age_days": 16,
    "trust": 90
   },
   {
@@ -6038,7 +6206,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Logistics",
-   "age_days": 15,
+   "age_days": 16,
    "trust": 90
   },
   {
@@ -6052,7 +6220,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 15,
+   "age_days": 16,
    "trust": 90
   },
   {
@@ -6066,7 +6234,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 15,
+   "age_days": 16,
    "trust": 90
   },
   {
@@ -6080,7 +6248,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 15,
+   "age_days": 16,
    "trust": 90
   },
   {
@@ -6094,7 +6262,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Finance",
-   "age_days": 15,
+   "age_days": 16,
    "trust": 90
   },
   {
@@ -6108,7 +6276,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 15,
+   "age_days": 16,
    "trust": 90
   },
   {
@@ -6122,7 +6290,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 15,
+   "age_days": 16,
    "trust": 90
   },
   {
@@ -6136,7 +6304,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 15,
+   "age_days": 16,
    "trust": 90
   },
   {
@@ -6150,7 +6318,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 15,
+   "age_days": 16,
    "trust": 90
   },
   {
@@ -6164,7 +6332,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 15,
+   "age_days": 16,
    "trust": 90
   },
   {
@@ -6178,7 +6346,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Admin & Office",
-   "age_days": 15,
+   "age_days": 16,
    "trust": 90
   },
   {
@@ -6192,7 +6360,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Finance",
-   "age_days": 15,
+   "age_days": 16,
    "trust": 90
   },
   {
@@ -6206,7 +6374,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Finance",
-   "age_days": 15,
+   "age_days": 16,
    "trust": 90
   },
   {
@@ -6220,7 +6388,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Marketing",
-   "age_days": 15,
+   "age_days": 16,
    "trust": 90
   },
   {
@@ -6234,7 +6402,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 15,
+   "age_days": 16,
    "trust": 90
   },
   {
@@ -6248,7 +6416,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "IT & Software",
-   "age_days": 15,
+   "age_days": 16,
    "trust": 90
   },
   {
@@ -6262,7 +6430,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Retail",
-   "age_days": 15,
+   "age_days": 16,
    "trust": 90
   },
   {
@@ -6276,7 +6444,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 15,
+   "age_days": 16,
    "trust": 90
   },
   {
@@ -6290,7 +6458,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Retail",
-   "age_days": 15,
+   "age_days": 16,
    "trust": 90
   },
   {
@@ -6304,7 +6472,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 16,
+   "age_days": 17,
    "trust": 90
   },
   {
@@ -6318,7 +6486,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Retail",
-   "age_days": 16,
+   "age_days": 17,
    "trust": 90
   },
   {
@@ -6332,7 +6500,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 16,
+   "age_days": 17,
    "trust": 90
   },
   {
@@ -6346,7 +6514,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 16,
+   "age_days": 17,
    "trust": 90
   },
   {
@@ -6360,7 +6528,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Marketing",
-   "age_days": 16,
+   "age_days": 17,
    "trust": 90
   },
   {
@@ -6374,7 +6542,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Logistics",
-   "age_days": 16,
+   "age_days": 17,
    "trust": 90
   },
   {
@@ -6388,7 +6556,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Logistics",
-   "age_days": 16,
+   "age_days": 17,
    "trust": 90
   },
   {
@@ -6402,7 +6570,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Teacher",
-   "age_days": 16,
+   "age_days": 17,
    "trust": 90
   },
   {
@@ -6416,7 +6584,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 16,
+   "age_days": 17,
    "trust": 90
   },
   {
@@ -6430,7 +6598,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 16,
+   "age_days": 17,
    "trust": 90
   },
   {
@@ -6444,7 +6612,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 16,
+   "age_days": 17,
    "trust": 90
   },
   {
@@ -6458,7 +6626,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 16,
+   "age_days": 17,
    "trust": 90
   },
   {
@@ -6472,7 +6640,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 16,
+   "age_days": 17,
    "trust": 90
   },
   {
@@ -6486,7 +6654,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 16,
+   "age_days": 17,
    "trust": 90
   },
   {
@@ -6500,7 +6668,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 16,
+   "age_days": 17,
    "trust": 90
   },
   {
@@ -6514,7 +6682,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Finance",
-   "age_days": 16,
+   "age_days": 17,
    "trust": 90
   },
   {
@@ -6528,7 +6696,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 16,
+   "age_days": 17,
    "trust": 90
   },
   {
@@ -6542,7 +6710,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 16,
+   "age_days": 17,
    "trust": 90
   },
   {
@@ -6556,7 +6724,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 16,
+   "age_days": 17,
    "trust": 90
   },
   {
@@ -6570,7 +6738,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 16,
+   "age_days": 17,
    "trust": 90
   },
   {
@@ -6584,7 +6752,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 16,
+   "age_days": 17,
    "trust": 90
   },
   {
@@ -6598,7 +6766,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Retail",
-   "age_days": 16,
+   "age_days": 17,
    "trust": 90
   },
   {
@@ -6612,7 +6780,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 17,
+   "age_days": 18,
    "trust": 90
   },
   {
@@ -6626,7 +6794,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 17,
+   "age_days": 18,
    "trust": 90
   },
   {
@@ -6640,7 +6808,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 17,
+   "age_days": 18,
    "trust": 90
   },
   {
@@ -6654,7 +6822,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 17,
+   "age_days": 18,
    "trust": 90
   },
   {
@@ -6668,7 +6836,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 17,
+   "age_days": 18,
    "trust": 90
   },
   {
@@ -6682,7 +6850,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Logistics",
-   "age_days": 17,
+   "age_days": 18,
    "trust": 90
   },
   {
@@ -6696,7 +6864,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 17,
+   "age_days": 18,
    "trust": 90
   },
   {
@@ -6710,7 +6878,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 17,
+   "age_days": 18,
    "trust": 90
   },
   {
@@ -6724,7 +6892,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 17,
+   "age_days": 18,
    "trust": 90
   },
   {
@@ -6738,7 +6906,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Marketing",
-   "age_days": 17,
+   "age_days": 18,
    "trust": 90
   },
   {
@@ -6752,7 +6920,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Teacher",
-   "age_days": 17,
+   "age_days": 18,
    "trust": 90
   },
   {
@@ -6766,7 +6934,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 17,
+   "age_days": 18,
    "trust": 90
   },
   {
@@ -6780,7 +6948,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 17,
+   "age_days": 18,
    "trust": 90
   },
   {
@@ -6794,7 +6962,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 17,
+   "age_days": 18,
    "trust": 90
   },
   {
@@ -6808,7 +6976,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 17,
+   "age_days": 18,
    "trust": 90
   },
   {
@@ -6822,7 +6990,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 17,
+   "age_days": 18,
    "trust": 90
   },
   {
@@ -6836,7 +7004,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 17,
+   "age_days": 18,
    "trust": 90
   },
   {
@@ -6850,7 +7018,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Retail",
-   "age_days": 17,
+   "age_days": 18,
    "trust": 90
   },
   {
@@ -6864,7 +7032,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -6878,7 +7046,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -6892,7 +7060,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -6906,7 +7074,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -6920,7 +7088,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -6934,7 +7102,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -6948,7 +7116,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -6962,7 +7130,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -6976,7 +7144,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -6990,7 +7158,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7004,7 +7172,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7018,7 +7186,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7032,7 +7200,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7046,7 +7214,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7060,7 +7228,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7074,7 +7242,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7088,7 +7256,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7102,7 +7270,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7116,7 +7284,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7130,7 +7298,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Admin & Office",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7144,7 +7312,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7158,7 +7326,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7172,7 +7340,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7186,7 +7354,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Logistics",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7200,7 +7368,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7214,7 +7382,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7228,7 +7396,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7242,7 +7410,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7256,7 +7424,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7270,7 +7438,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Admin & Office",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7284,7 +7452,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7298,7 +7466,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7312,7 +7480,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7326,7 +7494,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7340,7 +7508,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7354,7 +7522,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7368,7 +7536,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7382,7 +7550,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7396,7 +7564,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7410,7 +7578,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7424,7 +7592,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7438,7 +7606,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7452,7 +7620,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7466,7 +7634,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7480,7 +7648,21 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 18,
+   "age_days": 19,
+   "trust": 90
+  },
+  {
+   "title": "Fashion Consultant Guess - Alexandria",
+   "company": "Chalhoub Group",
+   "location": "",
+   "apply_url": "https://careers.chalhoubgroup.com/jobs/8855545-fashion-consultant-guess-alexandria",
+   "posted_at": "2026-12-08",
+   "source": "Teamtailor",
+   "source_type": "employer",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Retail",
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7494,7 +7676,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Retail",
-   "age_days": 18,
+   "age_days": 19,
    "trust": 90
   },
   {
@@ -7508,7 +7690,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 19,
+   "age_days": 20,
    "trust": 90
   },
   {
@@ -7522,7 +7704,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 19,
+   "age_days": 20,
    "trust": 90
   },
   {
@@ -7536,7 +7718,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 19,
+   "age_days": 20,
    "trust": 90
   },
   {
@@ -7550,7 +7732,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 19,
+   "age_days": 20,
    "trust": 90
   },
   {
@@ -7564,7 +7746,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 19,
+   "age_days": 20,
    "trust": 90
   },
   {
@@ -7578,7 +7760,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 19,
+   "age_days": 20,
    "trust": 90
   },
   {
@@ -7592,7 +7774,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Real Estate",
-   "age_days": 19,
+   "age_days": 20,
    "trust": 90
   },
   {
@@ -7606,7 +7788,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Logistics",
-   "age_days": 19,
+   "age_days": 20,
    "trust": 90
   },
   {
@@ -7620,7 +7802,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 19,
+   "age_days": 20,
    "trust": 90
   },
   {
@@ -7634,7 +7816,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 19,
+   "age_days": 20,
    "trust": 90
   },
   {
@@ -7648,7 +7830,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 19,
+   "age_days": 20,
    "trust": 90
   },
   {
@@ -7662,7 +7844,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 19,
+   "age_days": 20,
    "trust": 90
   },
   {
@@ -7676,7 +7858,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 19,
+   "age_days": 20,
    "trust": 90
   },
   {
@@ -7690,7 +7872,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 19,
+   "age_days": 20,
    "trust": 90
   },
   {
@@ -7704,7 +7886,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "IT & Software",
-   "age_days": 19,
+   "age_days": 20,
    "trust": 90
   },
   {
@@ -7718,7 +7900,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Logistics",
-   "age_days": 19,
+   "age_days": 20,
    "trust": 90
   },
   {
@@ -7732,7 +7914,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 19,
+   "age_days": 20,
    "trust": 90
   },
   {
@@ -7746,7 +7928,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 19,
+   "age_days": 20,
    "trust": 90
   },
   {
@@ -7760,7 +7942,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 19,
+   "age_days": 20,
    "trust": 90
   },
   {
@@ -7774,7 +7956,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 19,
+   "age_days": 20,
    "trust": 90
   },
   {
@@ -7788,7 +7970,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 19,
+   "age_days": 20,
    "trust": 90
   },
   {
@@ -7802,7 +7984,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Finance",
-   "age_days": 19,
+   "age_days": 20,
    "trust": 90
   },
   {
@@ -7816,7 +7998,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 19,
+   "age_days": 20,
    "trust": 90
   },
   {
@@ -7830,7 +8012,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 19,
+   "age_days": 20,
    "trust": 90
   },
   {
@@ -7844,7 +8026,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 19,
+   "age_days": 20,
    "trust": 90
   },
   {
@@ -7858,7 +8040,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 20,
+   "age_days": 21,
    "trust": 90
   },
   {
@@ -7872,7 +8054,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 20,
+   "age_days": 21,
    "trust": 90
   },
   {
@@ -7886,7 +8068,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 20,
+   "age_days": 21,
    "trust": 90
   },
   {
@@ -7900,7 +8082,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 20,
+   "age_days": 21,
    "trust": 90
   },
   {
@@ -7914,7 +8096,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 20,
+   "age_days": 21,
    "trust": 90
   },
   {
@@ -7928,7 +8110,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 20,
+   "age_days": 21,
    "trust": 90
   },
   {
@@ -7942,7 +8124,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 20,
+   "age_days": 21,
    "trust": 90
   },
   {
@@ -7956,7 +8138,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 20,
+   "age_days": 21,
    "trust": 90
   },
   {
@@ -7970,7 +8152,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 20,
+   "age_days": 21,
    "trust": 90
   },
   {
@@ -7984,7 +8166,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 20,
+   "age_days": 21,
    "trust": 90
   },
   {
@@ -7998,7 +8180,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Admin & Office",
-   "age_days": 20,
+   "age_days": 21,
    "trust": 90
   },
   {
@@ -8012,7 +8194,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 20,
+   "age_days": 21,
    "trust": 90
   },
   {
@@ -8026,7 +8208,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 20,
+   "age_days": 21,
    "trust": 90
   },
   {
@@ -8040,7 +8222,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 20,
+   "age_days": 21,
    "trust": 90
   },
   {
@@ -8054,7 +8236,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 22,
+   "age_days": 23,
    "trust": 90
   },
   {
@@ -8068,7 +8250,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Admin & Office",
-   "age_days": 22,
+   "age_days": 23,
    "trust": 90
   },
   {
@@ -8082,7 +8264,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 22,
+   "age_days": 23,
    "trust": 90
   },
   {
@@ -8096,7 +8278,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 22,
+   "age_days": 23,
    "trust": 90
   },
   {
@@ -8110,7 +8292,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 22,
+   "age_days": 23,
    "trust": 90
   },
   {
@@ -8124,7 +8306,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Admin & Office",
-   "age_days": 22,
+   "age_days": 23,
    "trust": 90
   },
   {
@@ -8138,7 +8320,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 22,
+   "age_days": 23,
    "trust": 90
   },
   {
@@ -8152,7 +8334,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Admin & Office",
-   "age_days": 22,
+   "age_days": 23,
    "trust": 90
   },
   {
@@ -8166,7 +8348,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 22,
+   "age_days": 23,
    "trust": 90
   },
   {
@@ -8180,7 +8362,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Admin & Office",
-   "age_days": 22,
+   "age_days": 23,
    "trust": 90
   },
   {
@@ -8194,7 +8376,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 22,
+   "age_days": 23,
    "trust": 90
   },
   {
@@ -8208,7 +8390,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 22,
+   "age_days": 23,
    "trust": 90
   },
   {
@@ -8222,7 +8404,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 22,
+   "age_days": 23,
    "trust": 90
   },
   {
@@ -8236,7 +8418,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 22,
+   "age_days": 23,
    "trust": 90
   },
   {
@@ -8250,7 +8432,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Logistics",
-   "age_days": 23,
+   "age_days": 24,
    "trust": 90
   },
   {
@@ -8264,7 +8446,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 23,
+   "age_days": 24,
    "trust": 90
   },
   {
@@ -8278,7 +8460,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 23,
+   "age_days": 24,
    "trust": 90
   },
   {
@@ -8292,7 +8474,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 23,
+   "age_days": 24,
    "trust": 90
   },
   {
@@ -8306,7 +8488,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 23,
+   "age_days": 24,
    "trust": 90
   },
   {
@@ -8320,7 +8502,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 23,
+   "age_days": 24,
    "trust": 90
   },
   {
@@ -8334,7 +8516,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 23,
+   "age_days": 24,
    "trust": 90
   },
   {
@@ -8348,7 +8530,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 24,
+   "age_days": 25,
    "trust": 90
   },
   {
@@ -8362,7 +8544,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 24,
+   "age_days": 25,
    "trust": 90
   },
   {
@@ -8376,7 +8558,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 24,
+   "age_days": 25,
    "trust": 90
   },
   {
@@ -8390,7 +8572,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 24,
+   "age_days": 25,
    "trust": 90
   },
   {
@@ -8404,7 +8586,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 24,
+   "age_days": 25,
    "trust": 90
   },
   {
@@ -8418,7 +8600,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 24,
+   "age_days": 25,
    "trust": 90
   },
   {
@@ -8432,7 +8614,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 24,
+   "age_days": 25,
    "trust": 90
   },
   {
@@ -8446,7 +8628,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 24,
+   "age_days": 25,
    "trust": 90
   },
   {
@@ -8460,7 +8642,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 24,
+   "age_days": 25,
    "trust": 90
   },
   {
@@ -8474,7 +8656,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 24,
+   "age_days": 25,
    "trust": 90
   },
   {
@@ -8488,7 +8670,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 24,
+   "age_days": 25,
    "trust": 90
   },
   {
@@ -8502,7 +8684,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Finance",
-   "age_days": 24,
+   "age_days": 25,
    "trust": 90
   },
   {
@@ -8516,7 +8698,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Finance",
-   "age_days": 24,
+   "age_days": 25,
    "trust": 90
   },
   {
@@ -8530,7 +8712,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 24,
+   "age_days": 25,
    "trust": 90
   },
   {
@@ -8544,7 +8726,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Finance",
-   "age_days": 24,
+   "age_days": 25,
    "trust": 90
   },
   {
@@ -8558,7 +8740,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Finance",
-   "age_days": 24,
+   "age_days": 25,
    "trust": 90
   },
   {
@@ -8572,7 +8754,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "IT & Software",
-   "age_days": 24,
+   "age_days": 25,
    "trust": 90
   },
   {
@@ -8586,7 +8768,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Finance",
-   "age_days": 24,
+   "age_days": 25,
    "trust": 90
   },
   {
@@ -8600,7 +8782,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 25,
+   "age_days": 26,
    "trust": 90
   },
   {
@@ -8614,7 +8796,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 25,
+   "age_days": 26,
    "trust": 90
   },
   {
@@ -8628,7 +8810,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Hotel Front Office",
-   "age_days": 25,
+   "age_days": 26,
    "trust": 90
   },
   {
@@ -8642,7 +8824,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 25,
+   "age_days": 26,
    "trust": 90
   },
   {
@@ -8656,7 +8838,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 25,
+   "age_days": 26,
    "trust": 90
   },
   {
@@ -8670,7 +8852,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 25,
+   "age_days": 26,
    "trust": 90
   },
   {
@@ -8684,7 +8866,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 25,
+   "age_days": 26,
    "trust": 90
   },
   {
@@ -8698,7 +8880,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 25,
+   "age_days": 26,
    "trust": 90
   },
   {
@@ -8712,7 +8894,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 25,
+   "age_days": 26,
    "trust": 90
   },
   {
@@ -8726,7 +8908,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 25,
+   "age_days": 26,
    "trust": 90
   },
   {
@@ -8740,7 +8922,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 25,
+   "age_days": 26,
    "trust": 90
   },
   {
@@ -8754,7 +8936,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 25,
+   "age_days": 26,
    "trust": 90
   },
   {
@@ -8768,7 +8950,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 25,
+   "age_days": 26,
    "trust": 90
   },
   {
@@ -8782,7 +8964,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 25,
+   "age_days": 26,
    "trust": 90
   },
   {
@@ -8796,7 +8978,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 25,
+   "age_days": 26,
    "trust": 90
   },
   {
@@ -8810,7 +8992,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 25,
+   "age_days": 26,
    "trust": 90
   },
   {
@@ -8824,7 +9006,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 25,
+   "age_days": 26,
    "trust": 90
   },
   {
@@ -8838,7 +9020,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 25,
+   "age_days": 26,
    "trust": 90
   },
   {
@@ -8852,7 +9034,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 25,
+   "age_days": 26,
    "trust": 90
   },
   {
@@ -8866,7 +9048,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 25,
+   "age_days": 26,
    "trust": 90
   },
   {
@@ -8880,7 +9062,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 25,
+   "age_days": 26,
    "trust": 90
   },
   {
@@ -8894,7 +9076,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 25,
+   "age_days": 26,
    "trust": 90
   },
   {
@@ -8908,7 +9090,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Marketing",
-   "age_days": 25,
+   "age_days": 26,
    "trust": 90
   },
   {
@@ -8922,7 +9104,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Marketing",
-   "age_days": 25,
+   "age_days": 26,
    "trust": 90
   },
   {
@@ -8936,7 +9118,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Retail",
-   "age_days": 25,
+   "age_days": 26,
    "trust": 90
   },
   {
@@ -8950,7 +9132,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "IT & Software",
-   "age_days": 26,
+   "age_days": 27,
    "trust": 90
   },
   {
@@ -8964,7 +9146,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 26,
+   "age_days": 27,
    "trust": 90
   },
   {
@@ -8978,7 +9160,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 26,
+   "age_days": 27,
    "trust": 90
   },
   {
@@ -8992,7 +9174,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 26,
+   "age_days": 27,
    "trust": 90
   },
   {
@@ -9006,7 +9188,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 26,
+   "age_days": 27,
    "trust": 90
   },
   {
@@ -9020,7 +9202,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Facilities & Services",
-   "age_days": 26,
+   "age_days": 27,
    "trust": 90
   },
   {
@@ -9034,7 +9216,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Housekeeping",
-   "age_days": 26,
+   "age_days": 27,
    "trust": 90
   },
   {
@@ -9048,7 +9230,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 26,
+   "age_days": 27,
    "trust": 90
   },
   {
@@ -9062,7 +9244,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Logistics",
-   "age_days": 26,
+   "age_days": 27,
    "trust": 90
   },
   {
@@ -9076,7 +9258,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 26,
+   "age_days": 27,
    "trust": 90
   },
   {
@@ -9090,7 +9272,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 26,
+   "age_days": 27,
    "trust": 90
   },
   {
@@ -9104,7 +9286,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 26,
+   "age_days": 27,
    "trust": 90
   },
   {
@@ -9118,7 +9300,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 26,
+   "age_days": 27,
    "trust": 90
   },
   {
@@ -9132,7 +9314,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 26,
+   "age_days": 27,
    "trust": 90
   },
   {
@@ -9146,7 +9328,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "IT & Software",
-   "age_days": 26,
+   "age_days": 27,
    "trust": 90
   },
   {
@@ -9160,7 +9342,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Marketing",
-   "age_days": 27,
+   "age_days": 28,
    "trust": 90
   },
   {
@@ -9174,7 +9356,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 27,
+   "age_days": 28,
    "trust": 90
   },
   {
@@ -9188,7 +9370,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 27,
+   "age_days": 28,
    "trust": 90
   },
   {
@@ -9202,7 +9384,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 27,
+   "age_days": 28,
    "trust": 90
   },
   {
@@ -9216,7 +9398,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 27,
+   "age_days": 28,
    "trust": 90
   },
   {
@@ -9230,7 +9412,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 27,
+   "age_days": 28,
    "trust": 90
   },
   {
@@ -9244,7 +9426,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 27,
+   "age_days": 28,
    "trust": 90
   },
   {
@@ -9258,7 +9440,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 27,
+   "age_days": 28,
    "trust": 90
   },
   {
@@ -9272,7 +9454,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 27,
+   "age_days": 28,
    "trust": 90
   },
   {
@@ -9286,7 +9468,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 27,
+   "age_days": 28,
    "trust": 90
   },
   {
@@ -9300,7 +9482,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 27,
+   "age_days": 28,
    "trust": 90
   },
   {
@@ -9314,7 +9496,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 27,
+   "age_days": 28,
    "trust": 90
   },
   {
@@ -9328,7 +9510,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 27,
+   "age_days": 28,
    "trust": 90
   },
   {
@@ -9342,7 +9524,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Kitchen & Chef",
-   "age_days": 27,
+   "age_days": 28,
    "trust": 90
   },
   {
@@ -9356,7 +9538,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Marketing",
-   "age_days": 27,
+   "age_days": 28,
    "trust": 90
   },
   {
@@ -9370,7 +9552,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 27,
+   "age_days": 28,
    "trust": 90
   },
   {
@@ -9384,7 +9566,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Retail",
-   "age_days": 27,
+   "age_days": 28,
    "trust": 90
   },
   {
@@ -9398,7 +9580,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 28,
+   "age_days": 29,
    "trust": 90
   },
   {
@@ -9412,76 +9594,6 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "F&B Service",
-   "age_days": 28,
-   "trust": 90
-  },
-  {
-   "title": "Duty Engineer",
-   "company": "Rotana Hotels",
-   "location": "Ras Al-Khaimah, United Arab Emirates",
-   "apply_url": "https://apply.workable.com/j/D6A313ABED/apply",
-   "posted_at": "2026-11-27",
-   "source": "Workable",
-   "source_type": "employer",
-   "salary": null,
-   "visa_sponsorship": false,
-   "category": "Facilities & Services",
-   "age_days": 29,
-   "trust": 90
-  },
-  {
-   "title": "Private Driver - UHNW Private Household",
-   "company": "White Spot Facilities Management Services LLC",
-   "location": "Dubai, United Arab Emirates",
-   "apply_url": "https://apply.workable.com/j/FA93E236D9/apply",
-   "posted_at": "2026-11-27",
-   "source": "Workable",
-   "source_type": "employer",
-   "salary": null,
-   "visa_sponsorship": false,
-   "category": "Logistics",
-   "age_days": 29,
-   "trust": 90
-  },
-  {
-   "title": "Accountant",
-   "company": "Delivery Hero",
-   "location": "Dubai, , United Arab Emirates",
-   "apply_url": "https://jobs.smartrecruiters.com/DeliveryHero/744000164030179",
-   "posted_at": "2026-11-27",
-   "source": "SmartRecruiters",
-   "source_type": "employer",
-   "salary": null,
-   "visa_sponsorship": false,
-   "category": "Finance",
-   "age_days": 29,
-   "trust": 90
-  },
-  {
-   "title": "General Technician",
-   "company": "Grand Millennium Al Wahda",
-   "location": "",
-   "apply_url": "https://grand-millennium-al-wahda.millenniumhotelscareers.com/jobs/8805120-general-technician",
-   "posted_at": "2026-11-27",
-   "source": "Teamtailor",
-   "source_type": "employer",
-   "salary": null,
-   "visa_sponsorship": false,
-   "category": "Facilities & Services",
-   "age_days": 29,
-   "trust": 90
-  },
-  {
-   "title": "Fashion Consultant - Tory Burch, Dubai Mall",
-   "company": "Chalhoub Group",
-   "location": "",
-   "apply_url": "https://careers.chalhoubgroup.com/jobs/8807020-fashion-consultant-tory-burch-dubai-mall",
-   "posted_at": "2026-11-27",
-   "source": "Teamtailor",
-   "source_type": "employer",
-   "salary": null,
-   "visa_sponsorship": false,
-   "category": "Retail",
    "age_days": 29,
    "trust": 90
   },
@@ -11138,101 +11250,59 @@
    "trust": 90
   },
   {
-   "title": "Walk-In Interview – Sales Executive | Telecom Industry | B2B Sales",
-   "company": "Mega Vision (Channel Partner For Etisalat)",
+   "title": "Title      Client Services Ambassador",
+   "company": "Mediclinic International",
    "location": "Dubai",
-   "apply_url": "https://ae.indeed.com/viewjob?jk=26ffe6693d2eccf3",
-   "posted_at": "2026-12-26",
-   "source": "Indeed",
-   "source_type": "aggregator",
-   "salary": " 2500-5000",
-   "visa_sponsorship": false,
-   "category": "Sales",
-   "age_days": 0,
-   "trust": 83
-  },
-  {
-   "title": "Luxury Watch Client Experience & Sales Specialist",
-   "company": "Inter Luxury Group",
-   "location": "Dubai",
-   "apply_url": "https://www.jobleads.com/ae/job/luxury-watch-client-experience-sales-specialist--dubai--e654ecea6dc4da843a66885567bec1023",
-   "posted_at": "2026-12-26",
+   "apply_url": "https://www.jobleads.com/ae/job/title-client-services-ambassador--dubai--e2aab87d4ddecf0bad70db4bd15ea6723",
+   "posted_at": "2026-12-27",
    "source": "JobLeads",
    "source_type": "aggregator",
-   "salary": " 60000-108000",
+   "salary": " 45000-75000",
    "visa_sponsorship": false,
    "category": "Other",
    "age_days": 0,
    "trust": 83
   },
   {
-   "title": "Sales & Project Coordinator – Building Materials Trading",
-   "company": "IMEP Engineering and Contracting LLC",
+   "title": "Walk-In Interview – Sales Executive | Telecom Industry | B2B Sales",
+   "company": "Mega Vision (Channel Partner For Etisalat)",
    "location": "Dubai",
-   "apply_url": "https://ae.indeed.com/viewjob?jk=c5d3b195ec5b8950",
-   "posted_at": "2026-12-26",
-   "source": "Indeed",
-   "source_type": "aggregator",
-   "salary": " 2900-4000",
-   "visa_sponsorship": false,
-   "category": "Admin & Office",
-   "age_days": 0,
-   "trust": 83
-  },
-  {
-   "title": "Receptionist cum Admin Assistant (Global Surfaces FZE) - Dubai, UAE",
-   "company": "Global Surfaces FZE, Jebel Ali, Dubai",
-   "location": "Dubai",
-   "apply_url": "https://ae.jooble.org/jdp/5514879185972739106",
-   "posted_at": "2026-12-26",
-   "source": "Jooble",
-   "source_type": "aggregator",
-   "salary": " 2500-3500",
-   "visa_sponsorship": false,
-   "category": "Hotel Front Office",
-   "age_days": 0,
-   "trust": 83
-  },
-  {
-   "title": "EYFS Teacher",
-   "company": "Freka nursery",
-   "location": "Sharjah",
-   "apply_url": "https://ae.indeed.com/viewjob?jk=5b4882c95ae1def9",
+   "apply_url": "https://ae.indeed.com/viewjob?jk=26ffe6693d2eccf3",
    "posted_at": "2026-12-25",
    "source": "Indeed",
    "source_type": "aggregator",
-   "salary": " 2000-4000",
+   "salary": " 2500-5000",
    "visa_sponsorship": false,
-   "category": "Teacher",
-   "age_days": 1,
-   "trust": 83
-  },
-  {
-   "title": "admin and operation executive",
-   "company": "M J N Consult Arabia",
-   "location": "Dubai",
-   "apply_url": "https://ae.indeed.com/viewjob?jk=03c52b2a95cb9c97",
-   "posted_at": "2026-12-24",
-   "source": "Indeed",
-   "source_type": "aggregator",
-   "salary": " 3000-5000",
-   "visa_sponsorship": false,
-   "category": "Admin & Office",
+   "category": "Sales",
    "age_days": 2,
    "trust": 83
   },
   {
-   "title": "Junior Admin & Accounts Officer",
-   "company": "MEPL International",
+   "title": "Inside Sales Manager",
+   "company": "Venture Zone Business Center",
    "location": "Dubai",
-   "apply_url": "https://www.jobleads.com/ae/job/junior-admin-accounts-officer--dubai--e3b6d0a18a4f5757b03f8af8cfaff6869",
+   "apply_url": "https://ae.indeed.com/viewjob?jk=a733e11192b01b87",
+   "posted_at": "2026-12-25",
+   "source": "Indeed",
+   "source_type": "aggregator",
+   "salary": " 5000-7000",
+   "visa_sponsorship": false,
+   "category": "Sales",
+   "age_days": 2,
+   "trust": 83
+  },
+  {
+   "title": "Regional FinTech Sales Leader – Shape Global Growth",
+   "company": "Doo Prime Limited",
+   "location": "Dubai",
+   "apply_url": "https://www.jobleads.com/ae/job/regional-fintech-sales-leader-shape-global-growth--dubai--e6d56c0c0e3d5faf11537ed883bb58920",
    "posted_at": "2026-12-24",
    "source": "JobLeads",
    "source_type": "aggregator",
-   "salary": " 36000-54000",
+   "salary": " 180000-300000",
    "visa_sponsorship": false,
-   "category": "Admin & Office",
-   "age_days": 2,
+   "category": "Other",
+   "age_days": 3,
    "trust": 83
   },
   {
@@ -11246,7 +11316,7 @@
    "salary": " 48000-72000",
    "visa_sponsorship": false,
    "category": "Admin & Office",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 83
   },
   {
@@ -11260,21 +11330,21 @@
    "salary": " 5000-10000",
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 83
   },
   {
-   "title": "Russian-Speaking  Luxury Sales Associate in Dubai",
-   "company": "Grand Prestige",
+   "title": "Customer Care Specialist",
+   "company": "ASHTAMUDI WELLNESS BEAUTY SALON LLC",
    "location": "Dubai",
-   "apply_url": "https://www.bayt.com/en/uae/jobs/russian-speaking-luxury-sales-associate-in-dubai-5499373/",
-   "posted_at": "2026-12-23",
-   "source": "Bayt.com",
+   "apply_url": "https://ae.indeed.com/viewjob?jk=e0b3881d98c96db9",
+   "posted_at": "2026-12-22",
+   "source": "Indeed",
    "source_type": "aggregator",
-   "salary": " 2000-3000",
+   "salary": " 2800-3500",
    "visa_sponsorship": false,
-   "category": "Retail",
-   "age_days": 3,
+   "category": "Customer Support",
+   "age_days": 5,
    "trust": 83
   },
   {
@@ -11288,7 +11358,21 @@
    "salary": " 3500-5000",
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 4,
+   "age_days": 5,
+   "trust": 83
+  },
+  {
+   "title": "Early Years Teacher (KG Teacher) - Dubai / Sharjah / Abu Dhabi, UAE",
+   "company": "Step 2 Recruitment LTD",
+   "location": "Dubai",
+   "apply_url": "https://www.reed.co.uk/jobs/early-years-teacher-kg-teacher-dubai-sharjah-abu-dhabi-uae/57707772",
+   "posted_at": "2026-12-22",
+   "source": "reed.co.uk",
+   "source_type": "aggregator",
+   "salary": " 35000-45000",
+   "visa_sponsorship": false,
+   "category": "Teacher",
+   "age_days": 5,
    "trust": 83
   },
   {
@@ -11302,21 +11386,35 @@
    "salary": " 2000-3999",
    "visa_sponsorship": false,
    "category": "Retail",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 83
   },
   {
-   "title": "Class Teacher Primary Section",
-   "company": "Jack and Jill Nursery",
-   "location": "Al Ain - Abu Dhabi",
-   "apply_url": "https://ae.indeed.com/m/viewjob?jk=ced63b0294d11387&from=serp&tk=1kaipv89h294l002&xkcb=SoDG67M2aS7y19QB2x0bbzkdCdPP",
+   "title": "Call Center Agent / Customer Service Representative",
+   "company": "Impressions",
+   "location": "Sharjah",
+   "apply_url": "https://ae.indeed.com/viewjob?jk=8b01b026a2c57c43",
    "posted_at": "2026-12-21",
    "source": "Indeed",
    "source_type": "aggregator",
-   "salary": " 1-4",
+   "salary": " 1900-3500",
    "visa_sponsorship": false,
-   "category": "Teacher",
-   "age_days": 5,
+   "category": "Customer Support",
+   "age_days": 6,
+   "trust": 83
+  },
+  {
+   "title": "Confidential Administrative Assistant - Business Office",
+   "company": "Hazlet Township Public School District",
+   "location": "Dubai",
+   "apply_url": "https://www.jobleads.com/ae/job/confidential-administrative-assistant-business-office--dubai-emirate--e55e8b9d97b4b290a3fc9b3515132b6c1",
+   "posted_at": "2026-12-21",
+   "source": "JobLeads",
+   "source_type": "aggregator",
+   "salary": " 140000-191000",
+   "visa_sponsorship": false,
+   "category": "Admin & Office",
+   "age_days": 6,
    "trust": 83
   },
   {
@@ -11330,35 +11428,63 @@
    "salary": " 90000-150000",
    "visa_sponsorship": false,
    "category": "Retail",
-   "age_days": 5,
-   "trust": 83
-  },
-  {
-   "title": "Sales Associate/Cashier",
-   "company": "OC Home Furniture",
-   "location": "Dubai",
-   "apply_url": "https://ae.indeed.com/viewjob?jk=2751cd10600b13e2",
-   "posted_at": "2026-12-20",
-   "source": "Indeed",
-   "source_type": "aggregator",
-   "salary": " 3000-3500",
-   "visa_sponsorship": false,
-   "category": "Retail",
    "age_days": 6,
    "trust": 83
   },
   {
-   "title": "PERS Sales Leader MENA & APAC",
-   "company": "GE Vernova",
+   "title": "Retail Clerk - Resort Retail Sales and Customer Service",
+   "company": "Atlantis",
    "location": "Dubai",
-   "apply_url": "https://ae.jobrapido.com/jobpreview/3942675061340635136",
-   "posted_at": "2026-12-26",
-   "source": "Jobrapido.com",
+   "apply_url": "https://www.jobleads.com/ae/job/retail-clerk-resort-retail-sales-and-customer-service--dubai--eb27c5d488bbf41a5e92764f636f43fc0",
+   "posted_at": "2026-12-20",
+   "source": "JobLeads",
+   "source_type": "aggregator",
+   "salary": " 28000-50000",
+   "visa_sponsorship": false,
+   "category": "Customer Support",
+   "age_days": 7,
+   "trust": 83
+  },
+  {
+   "title": "Asst. Teacher",
+   "company": "IQ Nursery",
+   "location": "Abu Dhabi",
+   "apply_url": "https://ae.indeed.com/viewjob?jk=fcd9f1044d6abcff",
+   "posted_at": "2026-12-27",
+   "source": "Indeed",
    "source_type": "aggregator",
    "salary": null,
    "visa_sponsorship": false,
-   "category": "Other",
+   "category": "Teacher",
    "age_days": 0,
+   "trust": 80
+  },
+  {
+   "title": "Arabic A & B Teacher – Elementary",
+   "company": "Liwa Education",
+   "location": "United Arab Emirates",
+   "apply_url": "https://www.bayt.com/en/uae/jobs/arabic-a-b-teacher-elementary-75770212/",
+   "posted_at": "2026-12-27",
+   "source": "Bayt.com",
+   "source_type": "aggregator",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Teacher",
+   "age_days": 0,
+   "trust": 80
+  },
+  {
+   "title": "Arabic / French Customer Service",
+   "company": "BellavisoMedicalCenter",
+   "location": "Dubai",
+   "apply_url": "https://ae.linkedin.com/jobs/view/arabic-french-customer-service-at-bellavisomedicalcenter-4504700095",
+   "posted_at": "2026-12-25",
+   "source": "LinkedIn",
+   "source_type": "aggregator",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Customer Support",
+   "age_days": 2,
    "trust": 80
   },
   {
@@ -11366,41 +11492,41 @@
    "company": "Careers International",
    "location": "Dubai",
    "apply_url": "https://ae.jobsora.com/job-56381873601",
-   "posted_at": "2026-12-26",
-   "source": "Jobs",
-   "source_type": "aggregator",
-   "salary": null,
-   "visa_sponsorship": false,
-   "category": "Admin & Office",
-   "age_days": 0,
-   "trust": 80
-  },
-  {
-   "title": "Coordinator-Facilities Management Soft Services - Apply",
-   "company": "TG_HQJOBS",
-   "location": "Dubai",
-   "apply_url": "https://ae.jobsora.com/job-56381873324",
-   "posted_at": "2026-12-26",
-   "source": "Jobs",
-   "source_type": "aggregator",
-   "salary": null,
-   "visa_sponsorship": false,
-   "category": "Admin & Office",
-   "age_days": 0,
-   "trust": 80
-  },
-  {
-   "title": "Math Teacher - Secondary (Year 7 to 9)",
-   "company": "LEAMS Education",
-   "location": "United Arab Emirates",
-   "apply_url": "https://www.founditgulf.com/job/math-teacher-secondary-year-7-to-9-leams-education-united-arab-emirates-70457535",
    "posted_at": "2026-12-25",
-   "source": "Foundit",
+   "source": "Jobs",
    "source_type": "aggregator",
    "salary": null,
    "visa_sponsorship": false,
-   "category": "Teacher",
-   "age_days": 1,
+   "category": "Admin & Office",
+   "age_days": 2,
+   "trust": 80
+  },
+  {
+   "title": "Senior Administrator",
+   "company": "dnata",
+   "location": "Dubai",
+   "apply_url": "https://ae.linkedin.com/jobs/view/senior-administrator-at-dnata-4504254729",
+   "posted_at": "2026-12-25",
+   "source": "LinkedIn",
+   "source_type": "aggregator",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Admin & Office",
+   "age_days": 2,
+   "trust": 80
+  },
+  {
+   "title": "Client Services Account Manager - Apply",
+   "company": "transperfect4",
+   "location": "Dubai",
+   "apply_url": "https://ae.jobsora.com/job-56366482032",
+   "posted_at": "2026-12-24",
+   "source": "Jobs",
+   "source_type": "aggregator",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Sales",
+   "age_days": 3,
    "trust": 80
   },
   {
@@ -11414,21 +11540,35 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 80
   },
   {
-   "title": "Teacher - MFL (French or Spanish)",
-   "company": "Aldar Academies",
-   "location": "Abu Dhabi",
-   "apply_url": "https://www.naukrigulf.com/teacher-mfl-jobs-in-abu-dhabi-uae-in-aldar-academies-4-to-9-years-n-cd-10003050-jid-251226501000",
+   "title": "Makeup & Skincare Sales Advisor - Skin Load, Dubai Festival City Mall",
+   "company": "SK Cosmetics",
+   "location": "Dubai",
+   "apply_url": "https://ae.linkedin.com/jobs/view/makeup-skincare-sales-advisor-skin-load-dubai-festival-city-mall-at-sk-cosmetics-4504208735",
    "posted_at": "2026-12-24",
-   "source": "Naukrigulf",
+   "source": "LinkedIn",
+   "source_type": "aggregator",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Other",
+   "age_days": 3,
+   "trust": 80
+  },
+  {
+   "title": "Arabic Teacher (FS and Year 1) – Maternity Cover",
+   "company": "GEMS Education",
+   "location": "Sharjah",
+   "apply_url": "https://www.gulftalent.com/uae/jobs/arabic-teacher-fs-and-year-1-maternity-cover-668839",
+   "posted_at": "2026-12-24",
+   "source": "GulfTalent",
    "source_type": "aggregator",
    "salary": null,
    "visa_sponsorship": false,
    "category": "Teacher",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 80
   },
   {
@@ -11442,34 +11582,62 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Teacher",
-   "age_days": 2,
+   "age_days": 3,
    "trust": 80
   },
   {
-   "title": "Regional Sales Manager / Retail",
-   "company": "GlobalSync-Services",
-   "location": "Dubai",
-   "apply_url": "https://ae.linkedin.com/jobs/view/regional-sales-manager-retail-at-globalsync-services-4506308274",
+   "title": "Teacher - MFL (French or Spanish)",
+   "company": "Aldar Academies",
+   "location": "Abu Dhabi",
+   "apply_url": "https://www.naukrigulf.com/teacher-mfl-jobs-in-abu-dhabi-uae-in-aldar-academies-4-to-9-years-n-cd-10003050-jid-251226501000",
    "posted_at": "2026-12-24",
-   "source": "LinkedIn",
+   "source": "Naukrigulf",
    "source_type": "aggregator",
    "salary": null,
    "visa_sponsorship": false,
-   "category": "Sales",
-   "age_days": 2,
+   "category": "Teacher",
+   "age_days": 3,
    "trust": 80
   },
   {
-   "title": "Manager - Global Customer Service Operations",
-   "company": "Tata Communications",
-   "location": "Dubai",
-   "apply_url": "https://ae.indeed.com/viewjob?jk=5df1f5c23aeb099a",
-   "posted_at": "2026-12-23",
-   "source": "Indeed",
+   "title": "Temporary Classroom Teacher",
+   "company": "ADNOC Schools  ?? (Education Company inside ADNOC Oil and Gas Group)",
+   "location": "Abu Dhabi",
+   "apply_url": "https://www.founditgulf.com/job/temporary-classroom-teacher-adnoc-schools-education-company-inside-adnoc-oil-and-gas-group-abu-dhabi-70445691",
+   "posted_at": "2026-12-24",
+   "source": "Foundit",
    "source_type": "aggregator",
    "salary": null,
    "visa_sponsorship": false,
-   "category": "Customer Support",
+   "category": "Teacher",
+   "age_days": 3,
+   "trust": 80
+  },
+  {
+   "title": "Administrative & Operations Coordinator / Admin Operations Assistant",
+   "company": "Krave Mart (YC S22)",
+   "location": "Dubai",
+   "apply_url": "https://bebee.com/ae/jobs/administrative-operations-coordinator-admin-operations-assistant-krave-mart-yc-s22-dubai--fj-2536762612",
+   "posted_at": "2026-12-24",
+   "source": "BeBee",
+   "source_type": "aggregator",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Admin & Office",
+   "age_days": 3,
+   "trust": 80
+  },
+  {
+   "title": "Retail Operations",
+   "company": "SARPi Group",
+   "location": "Dubai",
+   "apply_url": "https://ae.trabajo.org/job-3374-c37a406e7307c5162802a3ee988f64a3",
+   "posted_at": "2026-12-24",
+   "source": "Trabajo.org",
+   "source_type": "aggregator",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Retail",
    "age_days": 3,
    "trust": 80
   },
@@ -11484,7 +11652,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Customer Support",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 80
   },
   {
@@ -11498,49 +11666,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Sales",
-   "age_days": 3,
-   "trust": 80
-  },
-  {
-   "title": "Sales (OPEN TO FRESHERS)",
-   "company": "Property Shop Investment L.L.C-S.P.C",
-   "location": "Dubai",
-   "apply_url": "https://ae.indeed.com/viewjob?jk=7d9320b5eb8d3c3e",
-   "posted_at": "2026-12-23",
-   "source": "Indeed",
-   "source_type": "aggregator",
-   "salary": null,
-   "visa_sponsorship": false,
-   "category": "Other",
-   "age_days": 3,
-   "trust": 80
-  },
-  {
-   "title": "English Language Teachers (For School) | Only candidates based outside UAE",
-   "company": "Experts Plus Recruitment Services",
-   "location": "United Arab Emirates",
-   "apply_url": "https://www.bayt.com/en/uae/jobs/english-language-teachers-for-school-only-candidates-based-outside-uae-75747714/",
-   "posted_at": "2026-12-23",
-   "source": "Bayt.com",
-   "source_type": "aggregator",
-   "salary": null,
-   "visa_sponsorship": false,
-   "category": "Teacher",
-   "age_days": 3,
-   "trust": 80
-  },
-  {
-   "title": "History and Social Studies Teacher (Middle and High School) - Apply",
-   "company": "MindBase Education",
-   "location": "Abu Dhabi",
-   "apply_url": "https://ae.jobsora.com/job-56347251351",
-   "posted_at": "2026-12-23",
-   "source": "Jobs",
-   "source_type": "aggregator",
-   "salary": null,
-   "visa_sponsorship": false,
-   "category": "Teacher",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 80
   },
   {
@@ -11554,21 +11680,21 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Teacher",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 80
   },
   {
-   "title": "Office Administration Manager",
-   "company": "Gotion Inc.",
+   "title": "Office Administrator and Travel Coordinator, Dubai",
+   "company": "Index",
    "location": "Dubai",
-   "apply_url": "https://ae.linkedin.com/jobs/view/office-administration-manager-at-gotion-inc-4506151223",
+   "apply_url": "https://ae.linkedin.com/jobs/view/office-administrator-and-travel-coordinator-dubai-at-index-4503893376",
    "posted_at": "2026-12-23",
    "source": "LinkedIn",
    "source_type": "aggregator",
    "salary": null,
    "visa_sponsorship": false,
    "category": "Admin & Office",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 80
   },
   {
@@ -11582,34 +11708,34 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Admin & Office",
-   "age_days": 3,
+   "age_days": 4,
    "trust": 80
   },
   {
-   "title": "Sales Associate- Steve Madden",
-   "company": "Apparel Group",
+   "title": "Admin – Real Estate Project Developments",
+   "company": "Dubai Sotheby's International Realty",
    "location": "Dubai",
-   "apply_url": "https://ae.linkedin.com/jobs/view/sales-associate-steve-madden-at-apparel-group-4472700224",
+   "apply_url": "https://ae.trabajo.org/job-2245-b80be690ae40f1c228193b2e3d206aa2",
    "posted_at": "2026-12-23",
-   "source": "LinkedIn",
+   "source": "Trabajo.org",
    "source_type": "aggregator",
    "salary": null,
    "visa_sponsorship": false,
-   "category": "Retail",
-   "age_days": 3,
+   "category": "Admin & Office",
+   "age_days": 4,
    "trust": 80
   },
   {
-   "title": "Customer Service Professional",
-   "company": "GoGetit",
+   "title": "Retail Sales Associate (Fashion Fabric Store) – Tagalog & English Speaker",
+   "company": "Tatiana Luxury Fabrics",
    "location": "Dubai",
-   "apply_url": "https://ae.indeed.com/viewjob?jk=34580118f108c385",
-   "posted_at": "2026-12-22",
+   "apply_url": "https://ae.indeed.com/viewjob?jk=29c3cc3a890460f3",
+   "posted_at": "2026-12-23",
    "source": "Indeed",
    "source_type": "aggregator",
    "salary": null,
    "visa_sponsorship": false,
-   "category": "Customer Support",
+   "category": "Retail",
    "age_days": 4,
    "trust": 80
   },
@@ -11624,7 +11750,21 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Customer Support",
-   "age_days": 4,
+   "age_days": 5,
+   "trust": 80
+  },
+  {
+   "title": "Customer Service - Arabic Speaker",
+   "company": "Royal Swiss Auto Services LLC.",
+   "location": "Dubai",
+   "apply_url": "https://bebee.com/ae/jobs/customer-service-arabic-speaker-royal-swiss-auto-services-llc-dubai--t7xk-1077267867",
+   "posted_at": "2026-12-22",
+   "source": "BeBee",
+   "source_type": "aggregator",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Customer Support",
+   "age_days": 5,
    "trust": 80
   },
   {
@@ -11638,7 +11778,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Customer Support",
-   "age_days": 4,
+   "age_days": 5,
    "trust": 80
   },
   {
@@ -11652,35 +11792,21 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Retail",
-   "age_days": 4,
-   "trust": 80
-  },
-  {
-   "title": "Team Leader - Customer Service",
-   "company": "CSS Group",
-   "location": "Dubai",
-   "apply_url": "https://ae.jooble.org/jdp/-7098677937994299391",
-   "posted_at": "2026-12-21",
-   "source": "Jooble",
-   "source_type": "aggregator",
-   "salary": null,
-   "visa_sponsorship": false,
-   "category": "Customer Support",
    "age_days": 5,
    "trust": 80
   },
   {
-   "title": "Arabic / French Customer Service",
-   "company": "BellavisoMedicalCenter",
+   "title": "Customer Service Agent, French Speakers",
+   "company": "Wheely",
    "location": "Dubai",
-   "apply_url": "https://bebee.com/ae/jobs/arabic-french-customer-service-bellavisomedicalcenter-dubai--fj-2529910250",
+   "apply_url": "https://ae.linkedin.com/jobs/view/customer-service-agent-french-speakers-at-wheely-4504861186",
    "posted_at": "2026-12-21",
-   "source": "BeBee",
+   "source": "LinkedIn",
    "source_type": "aggregator",
    "salary": null,
    "visa_sponsorship": false,
    "category": "Customer Support",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 80
   },
   {
@@ -11694,7 +11820,21 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Teacher",
-   "age_days": 5,
+   "age_days": 6,
+   "trust": 80
+  },
+  {
+   "title": "Executive Admin Officer - Family Office & Board Support",
+   "company": "talentbridgedubai",
+   "location": "Dubai",
+   "apply_url": "https://ae.jooble.org/jdp/4390849158557008060",
+   "posted_at": "2026-12-21",
+   "source": "Jooble",
+   "source_type": "aggregator",
+   "salary": null,
+   "visa_sponsorship": false,
+   "category": "Admin & Office",
+   "age_days": 6,
    "trust": 80
   },
   {
@@ -11708,7 +11848,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Admin & Office",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 80
   },
   {
@@ -11722,7 +11862,7 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Other",
-   "age_days": 5,
+   "age_days": 6,
    "trust": 80
   },
   {
@@ -11736,33 +11876,19 @@
    "salary": null,
    "visa_sponsorship": false,
    "category": "Teacher",
-   "age_days": 6,
-   "trust": 80
-  },
-  {
-   "title": "Executive - Customer Service (18 months contract)",
-   "company": "Seddiqi Holding",
-   "location": "Dubai",
-   "apply_url": "https://bebee.com/ae/jobs/executive-customer-service-18-months-contract-seddiqi-holding-dubai--fj-2528285353",
-   "posted_at": "2026-12-19",
-   "source": "BeBee",
-   "source_type": "aggregator",
-   "salary": null,
-   "visa_sponsorship": false,
-   "category": "Customer Support",
    "age_days": 7,
    "trust": 80
   }
  ],
  "errors": [],
  "source_counts": {
-  "aggregator": 44,
-  "employer": 794
+  "aggregator": 45,
+  "employer": 802
  },
  "dropped": {
-  "confidential": 5,
-  "national_only": 92,
+  "confidential": 4,
+  "national_only": 91,
   "fee_flag": 0,
-  "old": 800
+  "old": 794
  }
 }
